@@ -30,8 +30,6 @@
 
 # | Tham số | Giá trị |
 
-# | :--- | :--- |
-
 # | Sampling Frequency ($f\_s$) | 1 MHz |
 
 # | Signal Bandwidth ($B$) | 100 kHz |
